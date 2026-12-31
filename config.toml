@@ -1,6 +1,6 @@
 base_url = "https://agenticlinux.github.io"
 title = "AgenticLinux"
-description = "A Linux desktop built for working with AI agents. The claude, codex, opencode, openclaw and goose agents, Docker, Docker Sandboxes, QEMU with KVM and GPU runtimes are there on first boot, in a bootc image with atomic updates and automatic rollback."
+description = "A Linux desktop built for working with AI agents. Docker Engine, Docker Sandboxes, llmman, QEMU with KVM and GPU runtimes are ready on first boot, and you add the agents you want when you need them. It is a bootc image with atomic updates and automatic rollback."
 
 default_language = "en"
 compile_sass = false
@@ -22,12 +22,11 @@ render_emoji = false
 badge = "Free · Open source · Atomic updates"
 # The headline breaks before " for " into two lines.
 tagline = "A Linux desktop for working with AI agents."
-subtitle = "The claude, codex, opencode, openclaw and goose agents, Docker and GPU runtimes, ready on first boot. Updates are atomic, and rollback is one command."
+subtitle = "Docker, sandboxes, llmman, KVM and GPU runtimes, ready on first boot. Add the agents you want when you need them. Updates are atomic and roll back."
 
 hero_cmd = "sudo bootc switch docker.io/ericcurtin044/agenticlinux:kde"
 
-# Remove demo_url to hide the "Watch the demo" link.
-demo_url = "https://github.com/ericcurtin/ericcurtin.github.io/releases/download/assets/openclaw-web.mp4"
+# Set demo_url to a video to show a "Watch the demo" link.
 
 repo_url = "https://github.com/agenticlinux/agenticlinux"
 repo_name = "agenticlinux/agenticlinux"
