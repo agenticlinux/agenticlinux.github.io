@@ -7,6 +7,10 @@ date = 2026-11-04
 tags = ["announcement", "bootc"]
 +++
 
+> **Note, 31 December 2026:** the agents and their desktop apps listed below
+> are no longer in the image. You install them on demand: see the
+> [README](https://github.com/agenticlinux/agenticlinux/blob/main/README.md).
+
 AgenticLinux is a Linux desktop built for working with AI agents.
 Everything is there on first boot: the `claude`, `codex`, `opencode`,
 `openclaw` and `goose` agents, a way to run them side by side, a way to

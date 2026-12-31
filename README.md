@@ -93,7 +93,7 @@ here: this site is the landing page and the blog. Copy lives in `[extra]` in
 | `extra.start_url` | the "Get started" button (the main repository's Quick start) |
 | `extra.docs_url` | the "Docs" links in the header, footer and home page (the main repository's README) |
 | `extra.releases_url` | "Prefer an ISO? Download" |
-| `extra.demo_url` | an optional "Watch the demo" link. Remove the key to hide it |
+| `extra.demo_url` | an optional "Watch the demo" link, shown only when the key is set |
 | `extra.repo_url`, `extra.repo_name` | the GitHub link, and the `owner/repo` the star count is read from |
 
 The home page must fit on one screen with no scrollbar from 1920x1080 down
