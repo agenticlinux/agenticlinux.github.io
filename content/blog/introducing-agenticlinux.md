@@ -1,6 +1,6 @@
 +++
 title = "Introducing AgenticLinux"
-description = "A bootc-based Linux desktop with the AI agents, Docker, Docker Sandboxes, QEMU/KVM and GPU runtimes already installed, in ten variants on Fedora 44 and CentOS Stream 10."
+description = "A bootc-based Linux OS for working with AI agents, with Docker, Docker Sandboxes, QEMU/KVM and GPU runtimes already installed, in ten variants on Fedora 44 and CentOS Stream 10."
 date = 2026-11-04
 
 [taxonomies]
@@ -11,7 +11,7 @@ tags = ["announcement", "bootc"]
 > are no longer in the image. You install them on demand: see the
 > [README](https://github.com/agenticlinux/agenticlinux/blob/main/README.md).
 
-AgenticLinux is a Linux desktop built for working with AI agents.
+AgenticLinux is a Linux OS built for working with AI agents.
 Everything is there on first boot: the `claude`, `codex`, `opencode`,
 `openclaw` and `goose` agents, a way to run them side by side, a way to
 watch their usage limits, and the container and GPU tooling they usually
