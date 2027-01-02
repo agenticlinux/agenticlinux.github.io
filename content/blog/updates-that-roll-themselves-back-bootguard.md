@@ -19,7 +19,8 @@ itself and remembers not to try that image again.
 <!-- more -->
 
 It lives in the repository as `bootguard/`, is written in Rust, and
-covers `bootc upgrade --apply`. It replaces
+covers bootc updates, whether applied at once with `bootc upgrade --apply`
+or staged and applied at a later restart. It replaces
 [greenboot](https://github.com/fedora-iot/greenboot-rs), and the two
 should not be installed together.
 

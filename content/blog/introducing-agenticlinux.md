@@ -105,6 +105,12 @@ subject of the next post.
 Every build is also tagged `<variant>-<version>`, so you can pin one and
 switch back to the variant's tag to follow the newest again.
 
+> **Note, 2 January 2027:** updates are now automatic in every image. They
+> download in the background and take effect at your next restart; the
+> machine never restarts by itself. The paragraph below describes the first
+> images. See the
+> [README](https://github.com/agenticlinux/agenticlinux#updates).
+
 Nothing updates on its own by default. bootc has a timer for it, which
 checks an hour after boot and about every eight hours after that, and
 reboots as soon as it finds a new image:

@@ -1,6 +1,6 @@
 base_url = "https://agenticlinux.github.io"
 title = "AgenticLinux"
-description = "A Linux OS built for working with AI agents. Docker Engine, Docker Sandboxes, llmman, QEMU with KVM and GPU runtimes are ready on first boot, and you add the agents you want when you need them. It is a bootc image with atomic updates and automatic rollback."
+description = "A Linux OS built for working with AI agents. Docker Engine, Docker Sandboxes, llmman, QEMU with KVM and GPU runtimes are ready on first boot, and you add the agents you want when you need them. It keeps itself up to date: updates download in the background, take effect at your next restart, and a failed one rolls back."
 
 default_language = "en"
 compile_sass = false
@@ -19,10 +19,10 @@ smart_punctuation = true
 render_emoji = false
 
 [extra]
-badge = "Free · Open source · Atomic updates"
+badge = "Free · Open source · Automatic updates"
 # The headline breaks before " for " into two lines.
 tagline = "A Linux OS for working with AI agents."
-subtitle = "Docker, sandboxes, llmman, KVM and GPU runtimes, ready on first boot. Add the agents you want when you need them. Updates are atomic and roll back."
+subtitle = "Docker, sandboxes, llmman, KVM and GPU runtimes, ready on first boot. Add the agents you want when you need them. The OS updates itself in the background, never restarts by itself, and rolls back a failed update."
 
 hero_cmd = "sudo bootc switch docker.io/ericcurtin044/agenticlinux:kde"
 
